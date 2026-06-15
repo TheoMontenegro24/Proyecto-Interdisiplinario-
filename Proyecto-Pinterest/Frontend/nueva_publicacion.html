@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nueva publicación</title>
+
+    <link rel="stylesheet" href="css/global.css">
+
+</head>
+
+<body>
+
+    <main>
+
+        <form id="formPublicacion">
+
+            <h2>Nueva publicación</h2>
+
+            <input
+                type="text"
+                id="titulo"
+                placeholder="Título"
+                required
+            >
+
+            <textarea
+                id="descripcion"
+                placeholder="Descripción"
+                required
+            ></textarea>
+
+            <input
+                type="file"
+                id="imagen"
+                accept="image/*"
+                required
+            >
+
+            <button
+                type="submit"
+            >
+
+                Publicar
+
+            </button>
+
+        </form>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="js/nueva_publicacion.js"></script>
+
+</body>
+
+</html>

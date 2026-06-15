@@ -1,0 +1,70 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff;
+}
+
+.navbar{
+    position:sticky;
+    top:0;
+    background:white;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:15px 25px;
+    border-bottom:1px solid #eee;
+    z-index:100;
+}
+
+.logo{
+    color:#e60023;
+    font-size:1.6rem;
+    font-weight:bold;
+}
+
+.buscador{
+    flex:1;
+}
+
+.buscador input{
+    width:100%;
+    border:none;
+    background:#efefef;
+    padding:14px;
+    border-radius:30px;
+}
+
+.menu{
+    display:flex;
+    gap:15px;
+}
+
+.menu a{
+    font-weight:600;
+}
+
+.galeria{
+    column-count:5;
+    column-gap:15px;
+    padding:20px;
+}
+
+.pin{
+    margin-bottom:15px;
+    break-inside:avoid;
+    cursor:pointer;
+}
+
+.pin img{
+    width:100%;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.pin:hover img{
+    filter:brightness(.85);
+}
+
+.pin h3{
+    padding:8px 5px;
+    font-size:.9rem;
+}

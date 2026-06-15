@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Iniciar sesión</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/login.css">
+
+</head>
+
+<body>
+
+    <main class="contenedor-formulario">
+
+        <form id="loginForm" autocomplete="off">
+
+            <h2>Iniciar Sesión</h2>
+
+            <label for="correo">
+                Correo
+            </label>
+
+            <input
+                type="email"
+                id="correo"
+                name="correo"
+                autocomplete="email"
+                required>
+
+            <label for="clave">
+                Contraseña
+            </label>
+
+            <input
+                type="password"
+                id="clave"
+                name="clave"
+                autocomplete="current-password"
+                required>
+
+            <button type="submit">
+                Ingresar
+            </button>
+
+            <p id="mensajeError"></p>
+
+            <p>
+
+                ¿No tienes cuenta?
+
+                <a href="register.html">
+                    Regístrate
+                </a>
+
+            </p>
+
+        </form>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

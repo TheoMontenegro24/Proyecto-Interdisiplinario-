@@ -1,0 +1,57 @@
+```html
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo-texto">Pinterest</a>
+
+            <form class="buscador" autocomplete="off">
+
+                <input
+                    type="search"
+                    id="buscar"
+                    placeholder="Buscar ideas"
+                    aria-label="Buscar ideas">
+
+            </form>
+
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="usuario.html">Perfil</a></li>
+                <li><a href="login.html">Cerrar sesión</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section
+            id="galeria"
+            class="galeria"
+            aria-live="polite">
+
+        </section>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
+```

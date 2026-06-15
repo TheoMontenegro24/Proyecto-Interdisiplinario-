@@ -1,0 +1,45 @@
+.detalle{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:30px;
+padding:40px;
+}
+
+.detalle img{
+border-radius:20px;
+}
+
+.detalle-header{
+    padding:20px;
+}
+
+.volver{
+    display:inline-block;
+    padding:12px 20px;
+    background:#efefef;
+    border-radius:25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.volver:hover{
+    background:#dddddd;
+}
+
+aside{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+@media(max-width:768px){
+
+.detalle{
+grid-template-columns:1fr;
+}
+
+.galeria{
+column-count:2;
+}
+
+}

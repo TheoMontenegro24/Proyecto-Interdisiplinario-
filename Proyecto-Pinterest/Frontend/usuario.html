@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil | Pinterest</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/usuario.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            P
+        </a>
+
+        <form class="buscador" autocomplete="off">
+
+            <input
+                type="search"
+                placeholder="Buscar ideas"
+                aria-label="Buscar ideas">
+
+        </form>
+
+        <ul class="menu">
+
+            <li>
+                <a href="index.html">
+                    Inicio
+                </a>
+            </li>
+
+            <li>
+                <a href="usuario.html">
+                    Perfil
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="cerrarSesion">
+                    Cerrar sesión
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="perfil">
+
+        <img
+            id="avatar"
+            class="avatar"
+            src="img/default-user.png"
+            alt="Foto de perfil"
+            loading="lazy"
+            decoding="async">
+
+        <h1 id="nombre"></h1>
+
+        <p
+            id="username"
+            class="usuario">
+        </p>
+
+        <p
+            id="seguidores"
+            class="seguidores">
+
+            0 seguidores · 0 seguidos
+
+        </p>
+
+        <div class="acciones">
+
+            <button type="button">
+
+                Compartir
+
+            </button>
+
+            <button type="button">
+
+                Editar perfil
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section
+        id="publicaciones"
+        class="publicaciones">
+
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/usuario.js"></script>
+
+</body>
+
+</html>
